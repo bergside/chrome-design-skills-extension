@@ -1,5 +1,7 @@
 # TypeUI DESIGN.md Extractor (Chrome Extension)
 
+![tokens](https://img.shields.io/endpoint?url=https://gittokens.rsamf.com/badge/bergside/design-md-chrome)
+
 This Chrome extension extract styles and information from any given site and generates a `DESIGN.md` or `SKILL.md` file that you can use with tools such as Google Stitch, Claude Code, Codex, and others to build websites with a given design system blueprint. The file is based on the open-source [TypeUI DESIGN.md](https://www.typeui.sh/design-md) format.
 
 <img width="1200" height="630" alt="designmdchrome" src="https://github.com/user-attachments/assets/64efbebb-1c68-4ca1-8792-ca167d5e12d6" />
